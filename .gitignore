@@ -31,3 +31,4 @@ Thumbs.db
 # Local Codex and agent workspace state
 .codex/
 .agents/
+/outputs/bom_aggregate/node_modules/

@@ -4,7 +4,7 @@ Bifrǫst is a split-keyboard design project by [hringdrifi](https://github.com/h
 
 It is a wireless keyboard design based on the MDBT50Q module, which uses the Nordic nRF52840 SoC.
 
-![Bifrǫst split keyboard render](assets/bifrost-render.png)
+![Bifrǫst split keyboard photo](assets/bifrost-photo.jpg)
 
 ## Project status
 
